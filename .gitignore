@@ -1,0 +1,25 @@
+# ملفات التنفيذ
+*.exe
+*.out
+*.app
+*.o
+*.obj
+
+# مجلدات الإخراج أو البناء
+/build/
+/bin/
+/Debug/
+/Release/
+
+# ملفات مؤقتة
+*.log
+*.tmp
+*.temp
+
+# ملفات IDE لو بتستخدم VS Code أو CLion أو غيره
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
